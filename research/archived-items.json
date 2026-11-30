@@ -1,0 +1,47 @@
+[
+  {
+    "id": "archive-tioh-6457",
+    "heraldryId": 6457,
+    "name": "29TH INFANTRY DIVISION",
+    "kind": "SSI",
+    "itemTitle": "Shoulder Sleeve Insignia",
+    "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=6457&CategoryId=3648&grp=2&menu=Uniformed%20Services&ps=0&p=0",
+    "imageUrl": "https://tioh.army.mil/Handlers/ThumbnailHandler.ashx?id=3756&size=150",
+    "status": "archived-reference",
+    "source": "The Institute of Heraldry via Common Crawl",
+    "snapshotDate": "20241207",
+    "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-51/segments/1733066422909.99/warc/CC-MAIN-20241207010938-20241207040938-00663.warc.gz",
+    "offset": 527286791,
+    "length": 12094
+  },
+  {
+    "id": "archive-tioh-11837",
+    "heraldryId": 11837,
+    "name": "US ARMY EUROPE AND AFRICA",
+    "kind": "SSI",
+    "itemTitle": "Shoulder Sleeve Insignia",
+    "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=11837&CategoryId=7107&grp=2&menu=Uniformed%20Services&ps=24&p=0",
+    "imageUrl": "https://tioh.army.mil/Handlers/ThumbnailHandler.ashx?id=9048&size=150",
+    "status": "archived-reference",
+    "source": "The Institute of Heraldry via Common Crawl",
+    "snapshotDate": "20241207",
+    "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-51/segments/1733066422909.99/warc/CC-MAIN-20241207010938-20241207040938-00053.warc.gz",
+    "offset": 523964888,
+    "length": 12954
+  },
+  {
+    "id": "archive-tioh-11838",
+    "heraldryId": 11838,
+    "name": "US ARMY EUROPE AND AFRICA",
+    "kind": "DUI",
+    "itemTitle": "Distinctive Unit Insignia",
+    "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=11838&CategoryId=7107&grp=2&menu=Uniformed%20Services&ps=24&p=0",
+    "imageUrl": "https://tioh.army.mil/Handlers/ThumbnailHandler.ashx?id=9049&size=150",
+    "status": "archived-reference",
+    "source": "The Institute of Heraldry via Common Crawl",
+    "snapshotDate": "20241207",
+    "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-51/segments/1733066422909.99/warc/CC-MAIN-20241207010938-20241207040938-00842.warc.gz",
+    "offset": 515204482,
+    "length": 11692
+  }
+]

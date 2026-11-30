@@ -1,0 +1,18 @@
+{
+  "browser": "27.2",
+  "environment": "Windows WebKit, iPhone 13 viewport, local Vite server, new browser context per run, shared OS cache",
+  "variant": "male Class A",
+  "boundary": "navigation to asset-ready UI flag",
+  "samples": {
+    "original": [
+      7048,
+      6841,
+      4056
+    ],
+    "port": [
+      3033,
+      6916,
+      1514
+    ]
+  }
+}

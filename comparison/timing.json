@@ -1,0 +1,18 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3090 (0x00002204) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "width": 675,
+  "height": 680,
+  "results": {
+    "baseline": {
+      "p50Ms": 0.7000000476837158,
+      "p95Ms": 1.699999988079071,
+      "frames": 150
+    },
+    "skyshades": {
+      "p50Ms": 1.199999988079071,
+      "p95Ms": 2.100000023841858,
+      "frames": 150
+    }
+  },
+  "browser": "158.0.8127.88"
+}

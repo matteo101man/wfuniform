@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "WFUniform",
+    "slug": "wfuniform",
+    "owner": "g-market-ai",
+    "version": "1.0.0",
+    "ios": {
+      "bundleIdentifier": "com.wfuniform.configurator",
+      "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "482d800c-a28e-4656-8247-5f2a7aeaaafb"
+      }
+    }
+  }
+}

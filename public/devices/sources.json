@@ -1,0 +1,1009 @@
+[
+  {
+    "key": "infantry-enlisted",
+    "group": "enlisted",
+    "label": "Infantry",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_infantry_enlisted_branch_insignia_1447_adjg_enl_bi_3_5644a9fe-7026-4333-a936-58df93b1a1c9.jpeg?v=1653130237",
+    "source": "https://www.usamm.com/products/infantry-branch-insignia",
+    "file": "infantry-enlisted.png"
+  },
+  {
+    "key": "infantry-officer",
+    "group": "officer",
+    "label": "Infantry",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1413_us_army_infantry_officer_branch_insig_a4b0f59e-fe5e-4835-aa50-4256db116244.jpeg?v=1653129965",
+    "source": "https://www.usamm.com/products/infantry-branch-insignia",
+    "file": "infantry-officer.png"
+  },
+  {
+    "key": "u-s-letters-enlisted",
+    "group": "enlisted",
+    "label": "U.S. Letters",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_us_letters_enlisted_branch_insignia_1434_us_enl_bi_2_6b54d01e-e3bb-4e00-a04c-0d08d4ee66b0.jpeg?v=1652974338",
+    "source": "https://www.usamm.com/products/u-s-letters-branch-insignia",
+    "file": "u-s-letters-enlisted.png"
+  },
+  {
+    "key": "u-s-letters-officer",
+    "group": "officer",
+    "label": "U.S. Letters",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1433_us_army_us_letters_officer_branch_insignia_38153ad7-deab-4909-95fd-f8774172ed82.jpeg?v=1652957134",
+    "source": "https://www.usamm.com/products/u-s-letters-branch-insignia",
+    "file": "u-s-letters-officer.png"
+  },
+  {
+    "key": "engineer-enlisted",
+    "group": "enlisted",
+    "label": "Engineer",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_engineer_enlisted_branch_insignia_1444_adjg_enl_bi_2.jpeg?v=1653107506",
+    "source": "https://www.usamm.com/products/engineer-branch-insignia",
+    "file": "engineer-enlisted.png"
+  },
+  {
+    "key": "engineer-officer",
+    "group": "officer",
+    "label": "Engineer",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1410_us_army_engineer_officer_branch_insignia.jpeg?v=1653105230",
+    "source": "https://www.usamm.com/products/engineer-branch-insignia",
+    "file": "engineer-officer.png"
+  },
+  {
+    "key": "adjutant-general-enlisted",
+    "group": "enlisted",
+    "label": "Adjutant General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_amry_adjuntant_general_enlisted_branch_insignia_1435_adj_enl_bi_2_49e1ebac-9b4e-4ca6-b324-89d2a326e981.jpeg?v=1653103916",
+    "source": "https://www.usamm.com/products/adjutant-general-branch-insignia",
+    "file": "adjutant-general-enlisted.png"
+  },
+  {
+    "key": "adjutant-general-officer",
+    "group": "officer",
+    "label": "Adjutant General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1401_us_army_adjutant_general_ofiicer_branch_insig_d31628dd-f089-4f0a-a015-17199791a035.jpeg?v=1653097434",
+    "source": "https://www.usamm.com/products/adjutant-general-branch-insignia",
+    "file": "adjutant-general-officer.png"
+  },
+  {
+    "key": "ordnance-enlisted",
+    "group": "enlisted",
+    "label": "Ordnance",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_ordnance_enlisted_branch_insignia_1455_ord_enl_bi_2_3655288f-b5da-4309-b630-c75281f1efcc.jpeg?v=1653100167",
+    "source": "https://www.usamm.com/products/ordnance-branch-insignia",
+    "file": "ordnance-enlisted.png"
+  },
+  {
+    "key": "ordnance-officer",
+    "group": "officer",
+    "label": "Ordnance",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1425_us_army_ordnance_officer_branch_insignia_7cb204d3-4d0e-428c-b41f-99e15cb7d703.jpeg?v=1653107469",
+    "source": "https://www.usamm.com/products/ordnance-branch-insignia",
+    "file": "ordnance-officer.png"
+  },
+  {
+    "key": "military-police-enlisted",
+    "group": "enlisted",
+    "label": "Military Police",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_military_police_enlisted_branch_insignia_1453_mp_enl_bi_3_61bfeafd-00f9-4b9b-9e1b-5a841b75a14a.jpeg?v=1653098571",
+    "source": "https://www.usamm.com/products/military-police-branch-insignia",
+    "file": "military-police-enlisted.png"
+  },
+  {
+    "key": "military-police-officer",
+    "group": "officer",
+    "label": "Military Police",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_military_police_officer_branch_insignia_1420_mp_off_bi_2_1f7917db-6682-4401-af8d-882aa52498e8.jpeg?v=1653129244",
+    "source": "https://www.usamm.com/products/military-police-branch-insignia",
+    "file": "military-police-officer.png"
+  },
+  {
+    "key": "field-artillery-enlisted",
+    "group": "enlisted",
+    "label": "Field Artillery",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_field_artillery_enlisted_branch_insignia_1445_arty_enl_bi_2_47f3d7b3-8ed7-41e2-869e-a75df55a178b.jpeg?v=1652924135",
+    "source": "https://www.usamm.com/products/field-artillery-branch-insignia",
+    "file": "field-artillery-enlisted.png"
+  },
+  {
+    "key": "field-artillery-officer",
+    "group": "officer",
+    "label": "Field Artillery",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1411_us_army_field_artillery_officer_branch_insignia_0d302d57-3e11-44c2-b89e-b646a9590038.jpeg?v=1652974750",
+    "source": "https://www.usamm.com/products/field-artillery-branch-insignia",
+    "file": "field-artillery-officer.png"
+  },
+  {
+    "key": "medical-enlisted",
+    "group": "enlisted",
+    "label": "Medical",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1451_us_army_medical_enlisted_branch_insignia_97c8c896-4ae7-4542-b4fe-07aa3dc3ba32.jpeg?v=1652973989",
+    "source": "https://www.usamm.com/products/medical-branch-insignia",
+    "file": "medical-enlisted.png"
+  },
+  {
+    "key": "medical-officer",
+    "group": "officer",
+    "label": "Medical",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_medical_officer_branch_insignia_1417_med_off_bi_2_bd08a729-5954-475f-aa64-c6c19968c837.jpeg?v=1652951394",
+    "source": "https://www.usamm.com/products/medical-branch-insignia",
+    "file": "medical-officer.png"
+  },
+  {
+    "key": "signal-enlisted",
+    "group": "enlisted",
+    "label": "Signal",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_signal_enlisted_branch_insignia_1459_sign_enl_bi_2.jpeg?v=1652970426",
+    "source": "https://www.usamm.com/products/signal-branch-insignia",
+    "file": "signal-enlisted.png"
+  },
+  {
+    "key": "signal-officer",
+    "group": "officer",
+    "label": "Signal",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1427_us_army_signal_officer_branch_insignia.jpeg?v=1653108658",
+    "source": "https://www.usamm.com/products/signal-branch-insignia",
+    "file": "signal-officer.png"
+  },
+  {
+    "key": "aviation-enlisted",
+    "group": "enlisted",
+    "label": "Aviation",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_aviation_enlisted_branch_insignia_1438_avi_enl_bi_2_98408bad-49db-4fbc-8471-1a05739052be.jpeg?v=1653085125",
+    "source": "https://www.usamm.com/products/aviation-branch-insignia",
+    "file": "aviation-enlisted.png"
+  },
+  {
+    "key": "aviation-officer",
+    "group": "officer",
+    "label": "Aviation",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1404_us_army_aviation_officer_branch_insignia_7eafc41d-9d9c-4dca-b217-36582975e7e4.jpeg?v=1652922888",
+    "source": "https://www.usamm.com/products/aviation-branch-insignia",
+    "file": "aviation-officer.png"
+  },
+  {
+    "key": "quartermaster-enlisted",
+    "group": "enlisted",
+    "label": "Quartermaster",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1458_us_army_quartermaster_enlisted_branch_insignia_12a72f73-432c-45a0-99e7-994c20db16e6.jpeg?v=1652937718",
+    "source": "https://www.usamm.com/products/quartermaster-branch-insignia",
+    "file": "quartermaster-enlisted.png"
+  },
+  {
+    "key": "quartermaster-officer",
+    "group": "officer",
+    "label": "Quartermaster",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1426_us_army_quartermaster_officer_branch_insignia_0f2495a1-fa83-48ea-b1ec-a75b723f04d0.jpeg?v=1653097025",
+    "source": "https://www.usamm.com/products/quartermaster-branch-insignia",
+    "file": "quartermaster-officer.png"
+  },
+  {
+    "key": "military-intelligence-enlisted",
+    "group": "enlisted",
+    "label": "Military Intelligence",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_military_intelligence_elisted_branch_insignia_1452_mi_enl_bi_2_88e857bd-3acd-4616-b6d6-33fcd062a47d.jpeg?v=1653125886",
+    "source": "https://www.usamm.com/products/military-intelligence-branch-insignia",
+    "file": "military-intelligence-enlisted.png"
+  },
+  {
+    "key": "military-intelligence-officer",
+    "group": "officer",
+    "label": "Military Intelligence",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1419_MI_OFF_BI.jpg?v=1653091377",
+    "source": "https://www.usamm.com/products/military-intelligence-branch-insignia",
+    "file": "military-intelligence-officer.png"
+  },
+  {
+    "key": "transportation-enlisted",
+    "group": "enlisted",
+    "label": "Transportation",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_transportation_enlisted_branch_insignia_1461_trans_enl_bi_4_c2b9b4e1-9387-4719-a0f3-93261ffa6de0.jpeg?v=1652978272",
+    "source": "https://www.usamm.com/products/transportation-branch-insignia",
+    "file": "transportation-enlisted.png"
+  },
+  {
+    "key": "transportation-officer",
+    "group": "officer",
+    "label": "Transportation",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_trandsportation_officer_branch_insignia_1430_trns_off_bi_2_a64c27c3-0079-42bf-a086-143356cb4479.jpeg?v=1653085821",
+    "source": "https://www.usamm.com/products/transportation-branch-insignia",
+    "file": "transportation-officer.png"
+  },
+  {
+    "key": "armor-enlisted",
+    "group": "enlisted",
+    "label": "Armor",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_armor_enlisted_branch_insignia_1437_armr_enl_bi_3_e6c7790a-f739-4322-a98e-437a28497975.jpeg?v=1653117464",
+    "source": "https://www.usamm.com/products/armor-branch-insignia",
+    "file": "armor-enlisted.png"
+  },
+  {
+    "key": "armor-officer",
+    "group": "officer",
+    "label": "Armor",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1403_us_army_armor_officer_branch_insignia_4aee0bfb-4ff7-461a-8118-52e250b7fbe0.jpeg?v=1653118639",
+    "source": "https://www.usamm.com/products/armor-branch-insignia",
+    "file": "armor-officer.png"
+  },
+  {
+    "key": "cavalry-enlisted",
+    "group": "enlisted",
+    "label": "Cavalry",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_cavalry_enlisted_branch_insignia_1439_cav_enl_bi_2_e5e7c1d9-7088-46ee-b2d9-8ecee9fded7f.jpeg?v=1653084188",
+    "source": "https://www.usamm.com/products/cavalry-branch-insignia",
+    "file": "cavalry-enlisted.png"
+  },
+  {
+    "key": "cavalry-officer",
+    "group": "officer",
+    "label": "Cavalry",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_cavalry_officer_branch_insignia_1405_cav_off_bi_2_0793e608-27fa-4459-b800-c0dc66d55bbc.jpeg?v=1653126753",
+    "source": "https://www.usamm.com/products/cavalry-branch-insignia",
+    "file": "cavalry-officer.png"
+  },
+  {
+    "key": "logistics-officer",
+    "group": "officer",
+    "label": "Logistics",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/83806_officer_collar_device_22k_logistics.jpeg?v=1652928388",
+    "source": "https://www.usamm.com/products/us-army-logistics-officer-branch-insignia",
+    "file": "logistics-officer.png"
+  },
+  {
+    "key": "air-defense-artillery-enlisted",
+    "group": "enlisted",
+    "label": "Air Defense Artillery",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_air_defense_artillery_enlisted_branch_insignia_1436_aadef_enl_bi_2_962d8e45-9279-420c-9ba7-8c99ba421a26.jpeg?v=1652936964",
+    "source": "https://www.usamm.com/products/air-defense-artillery-branch-insignia",
+    "file": "air-defense-artillery-enlisted.png"
+  },
+  {
+    "key": "air-defense-artillery-officer",
+    "group": "officer",
+    "label": "Air Defense Artillery",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1402_us_army_air_defense_artillery_officer_branch_insignia_337d6e4c-07e3-4ce2-90a1-15c0f719c2b7.jpeg?v=1653087242",
+    "source": "https://www.usamm.com/products/air-defense-artillery-branch-insignia",
+    "file": "air-defense-artillery-officer.png"
+  },
+  {
+    "key": "civil-affairs-enlisted",
+    "group": "enlisted",
+    "label": "Civil Affairs",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1442_us_army_civil_affairs_enlisted_branch_insignia_c51408fe-b4cf-4d8b-b47a-1c14ede018ec.jpeg?v=1653134644",
+    "source": "https://www.usamm.com/products/civil-affairs-branch-insignia",
+    "file": "civil-affairs-enlisted.png"
+  },
+  {
+    "key": "civil-affairs-officer",
+    "group": "officer",
+    "label": "Civil Affairs",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1408_us_army_civil_affairs_officer_branch_insignia_2_2bd1b0e1-f2d1-44fa-a5b7-54ee26b86d96.jpeg?v=1653114522",
+    "source": "https://www.usamm.com/products/civil-affairs-branch-insignia",
+    "file": "civil-affairs-officer.png"
+  },
+  {
+    "key": "chemical-enlisted",
+    "group": "enlisted",
+    "label": "Chemical",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1441_us_army_chemical_enlisted_branch_insignia_8388d1e2-fcbd-4845-b2e1-1bdd76ca9b86.jpeg?v=1652954486",
+    "source": "https://www.usamm.com/products/chemical-branch-insignia",
+    "file": "chemical-enlisted.png"
+  },
+  {
+    "key": "chemical-officer",
+    "group": "officer",
+    "label": "Chemical",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1406_us_army_chemical_officer_branch_insignia_c891ab76-5eb4-44f6-927c-fe057cf2872b.jpeg?v=1653135056",
+    "source": "https://www.usamm.com/products/chemical-branch-insignia",
+    "file": "chemical-officer.png"
+  },
+  {
+    "key": "special-forces-enlisted",
+    "group": "enlisted",
+    "label": "Special Forces",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_special_forces_enlisted_branch_insignia_1460_specf_enl_bi_2_73329af5-49f2-493b-bdcc-2edc7a3f4d10.jpeg?v=1653130395",
+    "source": "https://www.usamm.com/products/special-forces-branch-insignia",
+    "file": "special-forces-enlisted.png"
+  },
+  {
+    "key": "special-forces-officer",
+    "group": "officer",
+    "label": "Special Forces",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1428_us_army_sp_forces_officer_branch_insignia_204124df-7710-4cca-9e60-99e5907564a4.jpeg?v=1653093256",
+    "source": "https://www.usamm.com/products/special-forces-branch-insignia",
+    "file": "special-forces-officer.png"
+  },
+  {
+    "key": "medical-service-officer",
+    "group": "officer",
+    "label": "Medical Service",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/80772.jpg?v=1653111017",
+    "source": "https://www.usamm.com/products/medical-service-branch-insignia-officer-18385",
+    "file": "medical-service-officer.png"
+  },
+  {
+    "key": "psychological-operations-enlisted",
+    "group": "enlisted",
+    "label": "Psychological Operations",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1457_us_army_psychological_operations_enlisted_branch_insig_1.jpeg?v=1653109687",
+    "source": "https://www.usamm.com/products/psychological-operations-branch-insignia-enlisted",
+    "file": "psychological-operations-enlisted.png"
+  },
+  {
+    "key": "judge-advocate-enlisted",
+    "group": "enlisted",
+    "label": "Judge Advocate",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_judge_advocate_enlisted_branch_insignia_1450_ja_enl_bi_2_e8f43c64-ecda-42cc-9916-d10a93da3ad4.jpeg?v=1652940825",
+    "source": "https://www.usamm.com/products/judge-advocate-branch-insignia",
+    "file": "judge-advocate-enlisted.png"
+  },
+  {
+    "key": "judge-advocate-officer",
+    "group": "officer",
+    "label": "Judge Advocate",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_judge_advocate_officer_branch_insignia_1416_ja_off_bi_2_c9fa36b7-a149-4007-832e-0009fa800a93.jpeg?v=1652970750",
+    "source": "https://www.usamm.com/products/judge-advocate-branch-insignia",
+    "file": "judge-advocate-officer.png"
+  },
+  {
+    "key": "finance-enlisted",
+    "group": "enlisted",
+    "label": "Finance",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_finance_enlisted_branch_insignia_1446_finc_enl_bi_hi_res.jpg?v=1653119090",
+    "source": "https://www.usamm.com/products/finance-branch-insignia",
+    "file": "finance-enlisted.png"
+  },
+  {
+    "key": "finance-officer",
+    "group": "officer",
+    "label": "Finance",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1412_us_army_finance_officer_branch_insignia_finc_off_bi_hi_res.jpeg?v=1652933334",
+    "source": "https://www.usamm.com/products/finance-branch-insignia",
+    "file": "finance-officer.png"
+  },
+  {
+    "key": "nurse-officer",
+    "group": "officer",
+    "label": "Nurse",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1423_us_army_nurse_n_officer_branch_insig_1.jpeg?v=1653093988",
+    "source": "https://www.usamm.com/products/nurse-branch-insignia-officer-18378",
+    "file": "nurse-officer.png"
+  },
+  {
+    "key": "command-sergeant-major-enlisted",
+    "group": "enlisted",
+    "label": "Command Sergeant Major",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_command_sergeant_major_enlisted_branch_insignia_1443_csm_enl_bi_1_1.jpeg?v=1653105012",
+    "source": "https://www.usamm.com/products/command-sergeant-major-branch-insignia-enlisted",
+    "file": "command-sergeant-major-enlisted.png"
+  },
+  {
+    "key": "general-staff-officer",
+    "group": "officer",
+    "label": "General Staff",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/80130_us_army_general_staff_officer_branch_insignia_1.jpeg?v=1652937196",
+    "source": "https://www.usamm.com/products/general-staff-branch-insignia-officer",
+    "file": "general-staff-officer.png"
+  },
+  {
+    "key": "medical-specialist-officer",
+    "group": "officer",
+    "label": "Medical Specialist",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_medical_s_officer_branch_insignia_1418_meds_off_bi_2.jpeg?v=1652938451",
+    "source": "https://www.usamm.com/products/medical-specialist-branch-insignia-officer-18373",
+    "file": "medical-specialist-officer.png"
+  },
+  {
+    "key": "musician-enlisted",
+    "group": "enlisted",
+    "label": "Musician",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1454_us_army_musician_enlisted_branch_insignia_c554674d-f1b4-47a8-b290-251b203b3cbc.jpeg?v=1653096365",
+    "source": "https://www.usamm.com/products/musician-branch-insignia",
+    "file": "musician-enlisted.png"
+  },
+  {
+    "key": "musician-officer",
+    "group": "officer",
+    "label": "Musician",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_musician_officer_branch_insignia_1421_musc_off_bi_2_0ca9136a-b69e-4e59-97bc-39c35f419fd1.jpeg?v=1652933390",
+    "source": "https://www.usamm.com/products/musician-branch-insignia",
+    "file": "musician-officer.png"
+  },
+  {
+    "key": "inspector-general-enlisted",
+    "group": "enlisted",
+    "label": "Inspector General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_inspector_general_enlisted_branch_insignia_1449_ig_enl_bi_4_1cad0112-56df-46ff-bc63-d30436286004.jpeg?v=1653087035",
+    "source": "https://www.usamm.com/products/inspector-general-branch-insignia",
+    "file": "inspector-general-enlisted.png"
+  },
+  {
+    "key": "inspector-general-officer",
+    "group": "officer",
+    "label": "Inspector General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1414_us_army_inspector_general_officer_branch_insignia_215c1e48-06a0-40d4-8a1e-44db28ce4cec.jpeg?v=1652918381",
+    "source": "https://www.usamm.com/products/inspector-general-branch-insignia",
+    "file": "inspector-general-officer.png"
+  },
+  {
+    "key": "public-affairs-enlisted",
+    "group": "enlisted",
+    "label": "Public Affairs",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_public_affairs_enlisted_branch_insignia_1456_pa_enl_bi_1_1.jpeg?v=1653129225",
+    "source": "https://www.usamm.com/products/public-affairs-branch-insignia-enlisted",
+    "file": "public-affairs-enlisted.png"
+  },
+  {
+    "key": "chaplains-assistant-enlisted",
+    "group": "enlisted",
+    "label": "Chaplains Assistant",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_chaplain_enlisted_branch_insignia_1440_chapln_enl_bi_1_1.jpeg?v=1653136179",
+    "source": "https://www.usamm.com/products/chaplains-assistant-branch-insignia-enlisted",
+    "file": "chaplains-assistant-enlisted.png"
+  },
+  {
+    "key": "dental-officer",
+    "group": "officer",
+    "label": "Dental",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/us_army_dental_d_officer_branch_insignia_1409_dentl_off_bi_2.jpeg?v=1653120355",
+    "source": "https://www.usamm.com/products/dental-branch-insignia-officer-18063",
+    "file": "dental-officer.png"
+  },
+  {
+    "key": "psychological-operations-officer",
+    "group": "officer",
+    "label": "Psychological Operations",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/officer_branch_insignia_81095.jpeg?v=1653113267",
+    "source": "https://www.usamm.com/products/pyschological-operations-branch-insignia-officer-right-and-left",
+    "file": "psychological-operations-officer.png"
+  },
+  {
+    "key": "veterinarian-officer",
+    "group": "officer",
+    "label": "Veterinarian",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/veterinarian_v_officer_branch_insignia_1431_vet_off_bi_1.jpeg?v=1653101898",
+    "source": "https://www.usamm.com/products/veterinarian-branch-insignia-officer-18382",
+    "file": "veterinarian-officer.png"
+  },
+  {
+    "key": "national-guard-bureau-officer",
+    "group": "officer",
+    "label": "National Guard Bureau",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1422_us_army_national_guard_buerau_officer_branch_insignia_1.jpeg?v=1653117213",
+    "source": "https://www.usamm.com/products/national-guard-bureau-branch-insignia-officer-18026",
+    "file": "national-guard-bureau-officer.png"
+  },
+  {
+    "key": "staff-specialist-officer",
+    "group": "officer",
+    "label": "Staff Specialist",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/1429_us_army_staff_specialist_officer_branch_insignia_1.jpeg?v=1652968143",
+    "source": "https://www.usamm.com/products/staff-specialist-branch-insignia-officer-18047",
+    "file": "staff-specialist-officer.png"
+  },
+  {
+    "key": "sleeve-pv2",
+    "group": "sleeve",
+    "label": "Large / Private",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E2_PVT_-_85593.jpg?v=1652913558",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-pv2.png"
+  },
+  {
+    "key": "sleeve-pfc",
+    "group": "sleeve",
+    "label": "Large / Private First Class",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E3_PFC_-_85594.jpg?v=1652964560",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-pfc.png"
+  },
+  {
+    "key": "sleeve-cpl",
+    "group": "sleeve",
+    "label": "Large / Corporal",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E4_Corporal_-_85595.jpg?v=1652973218",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-cpl.png"
+  },
+  {
+    "key": "sleeve-spc",
+    "group": "sleeve",
+    "label": "Large / Specialist",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E4_Specialist_-_85596.jpg?v=1653128451",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-spc.png"
+  },
+  {
+    "key": "sleeve-sgt",
+    "group": "sleeve",
+    "label": "Large / Sergeant",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E5_SGT_-_85597.jpg?v=1652922736",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-sgt.png"
+  },
+  {
+    "key": "sleeve-ssg",
+    "group": "sleeve",
+    "label": "Large / Staff Sergeant",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E6_-_Staff_SGT_-_85598.jpg?v=1653121598",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-ssg.png"
+  },
+  {
+    "key": "sleeve-sfc",
+    "group": "sleeve",
+    "label": "Large / Sergeant 1st Class",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E7_SGT_1st_Class_-_85599.jpg?v=1653109601",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-sfc.png"
+  },
+  {
+    "key": "sleeve-1sg",
+    "group": "sleeve",
+    "label": "Large / 1st Sergeant",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E8_1SGT_-_85600.jpg?v=1653124823",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-1sg.png"
+  },
+  {
+    "key": "sleeve-msg",
+    "group": "sleeve",
+    "label": "Large / Master Sergeant",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E8_MSGT_-_85601.jpg?v=1653137223",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-msg.png"
+  },
+  {
+    "key": "sleeve-sgm",
+    "group": "sleeve",
+    "label": "Large / Sgt. Major",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E9_SGT_MAJOR_-_85602.jpg?v=1652948127",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-sgm.png"
+  },
+  {
+    "key": "sleeve-csm",
+    "group": "sleeve",
+    "label": "Large / Command Sgt. Major",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/E9_CSM.jpg?v=1653131892",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-csm.png"
+  },
+  {
+    "key": "sleeve-sma",
+    "group": "sleeve",
+    "label": "Large / Sgt. Major of the Army",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/SMA_-_85604.jpg?v=1652988820",
+    "source": "https://www.usamm.com/products/army-service-green-uniform-asgu-enlisted-rank-large-small",
+    "file": "sleeve-sma.png"
+  },
+  {
+    "key": "mmark-w1",
+    "group": "mark",
+    "label": "WO1",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85734_WO-1.jpg?v=1653084804",
+    "source": "https://www.usamm.com/products/agsu-epaulets-warrant-officer",
+    "file": "mmark-w1.png"
+  },
+  {
+    "key": "mmark-w2",
+    "group": "mark",
+    "label": "WO2",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85735_WO-2.jpg?v=1652935931",
+    "source": "https://www.usamm.com/products/agsu-epaulets-warrant-officer",
+    "file": "mmark-w2.png"
+  },
+  {
+    "key": "mmark-w3",
+    "group": "mark",
+    "label": "WO3",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85736-WO-3.jpg?v=1652981129",
+    "source": "https://www.usamm.com/products/agsu-epaulets-warrant-officer",
+    "file": "mmark-w3.png"
+  },
+  {
+    "key": "mmark-w4",
+    "group": "mark",
+    "label": "WO4",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85737_WO-4.jpg?v=1652952545",
+    "source": "https://www.usamm.com/products/agsu-epaulets-warrant-officer",
+    "file": "mmark-w4.png"
+  },
+  {
+    "key": "mmark-w5",
+    "group": "mark",
+    "label": "WO5",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85738_WO-5.jpg?v=1652986597",
+    "source": "https://www.usamm.com/products/agsu-epaulets-warrant-officer",
+    "file": "mmark-w5.png"
+  },
+  {
+    "key": "mmark-o1",
+    "group": "mark",
+    "label": "2nd Lt.",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85739_2nd_LT.jpg?v=1652915509",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o1.png"
+  },
+  {
+    "key": "mmark-o2",
+    "group": "mark",
+    "label": "1st Lt.",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85740_1st_LT.jpg?v=1652977865",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o2.png"
+  },
+  {
+    "key": "mmark-o3",
+    "group": "mark",
+    "label": "Captain",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85741_CAPT.jpg?v=1652950071",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o3.png"
+  },
+  {
+    "key": "mmark-o4",
+    "group": "mark",
+    "label": "Major",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85742_MAJ.jpg?v=1653100011",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o4.png"
+  },
+  {
+    "key": "mmark-o5",
+    "group": "mark",
+    "label": "Lt. Col.",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85743_LT_COL.jpg?v=1653098879",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o5.png"
+  },
+  {
+    "key": "mmark-o6",
+    "group": "mark",
+    "label": "Colonel",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85744_COL.jpg?v=1653106679",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o6.png"
+  },
+  {
+    "key": "mmark-o7",
+    "group": "mark",
+    "label": "Brig General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85745_BRIG_GEN.jpg?v=1652940731",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o7.png"
+  },
+  {
+    "key": "mmark-o8",
+    "group": "mark",
+    "label": "Major General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85746_MAJ_GEN.jpg?v=1652965059",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o8.png"
+  },
+  {
+    "key": "mmark-o9",
+    "group": "mark",
+    "label": "Lt. General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85747_LT_GEN.jpg?v=1653091980",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o9.png"
+  },
+  {
+    "key": "mmark-o10",
+    "group": "mark",
+    "label": "General",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85748_4_STR_GN.jpg?v=1652931973",
+    "source": "https://www.usamm.com/products/agsu-epaulets-enlisted-and-officer",
+    "file": "mmark-o10.png"
+  },
+  {
+    "key": "fmark-o1",
+    "group": "mark",
+    "label": "2nd Lt.",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/Army_Epaulet_Small_AGSU_2LT.jpg?v=1773804540",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-enlisted-and-officer",
+    "file": "fmark-o1.png"
+  },
+  {
+    "key": "fmark-o2",
+    "group": "mark",
+    "label": "1st Lt.",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/Army_Epaulet_Small_AGSU_1LT.jpg?v=1773804542",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-enlisted-and-officer",
+    "file": "fmark-o2.png"
+  },
+  {
+    "key": "fmark-o3",
+    "group": "mark",
+    "label": "Captain",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/Army_Epaulet_Small_AGSU_CPT.jpg?v=1773804537",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-enlisted-and-officer",
+    "file": "fmark-o3.png"
+  },
+  {
+    "key": "fmark-o4",
+    "group": "mark",
+    "label": "Major",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/Army_Epaulet_Small_AGSU_MAJ.jpg?v=1773804543",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-enlisted-and-officer",
+    "file": "fmark-o4.png"
+  },
+  {
+    "key": "fmark-o5",
+    "group": "mark",
+    "label": "Lt. Col.",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/Army_Epaulet_Small_AGSU_LTC.jpg?v=1773804535",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-enlisted-and-officer",
+    "file": "fmark-o5.png"
+  },
+  {
+    "key": "fmark-o6",
+    "group": "mark",
+    "label": "Colonel",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/Army_Epaulet_Small_AGSU_COL.jpg?v=1773804538",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-enlisted-and-officer",
+    "file": "fmark-o6.png"
+  },
+  {
+    "key": "fmark-w1",
+    "group": "mark",
+    "label": "WO1",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/ArmyAGSUSmallEpaulet-WarrantOfficer1.webp?v=1787710496",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-warrant-officer",
+    "file": "fmark-w1.png"
+  },
+  {
+    "key": "fmark-w2",
+    "group": "mark",
+    "label": "WO2",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/ArmyAGSUSmallEpaulet-WarrantOfficer2.webp?v=1787710083",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-warrant-officer",
+    "file": "fmark-w2.png"
+  },
+  {
+    "key": "fmark-w3",
+    "group": "mark",
+    "label": "WO3",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/ArmyAGSUSmallEpaulet-WarrantOfficer3.webp?v=1787710750",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-warrant-officer",
+    "file": "fmark-w3.png"
+  },
+  {
+    "key": "fmark-w4",
+    "group": "mark",
+    "label": "WO4",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/ArmyAGSUSmallEpaulet-WarrantOfficer4.webp?v=1787710187",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-warrant-officer",
+    "file": "fmark-w4.png"
+  },
+  {
+    "key": "fmark-w5",
+    "group": "mark",
+    "label": "WO5",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/ArmyAGSUSmallEpaulet-WarrantOfficer5.webp?v=1787709860",
+    "source": "https://www.usamm.com/products/female-agsu-epaulets-warrant-officer",
+    "file": "fmark-w5.png"
+  },
+  {
+    "key": "metal-w1",
+    "label": "Warrant Officer 1",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/warrant_officer/sm/cw1.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-w1.svg"
+  },
+  {
+    "key": "metal-w2",
+    "label": "Chief Warrant Officer 2",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/warrant_officer/sm/cw2.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-w2.svg"
+  },
+  {
+    "key": "metal-w3",
+    "label": "Chief Warrant Officer 3",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/warrant_officer/sm/cw3.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-w3.svg"
+  },
+  {
+    "key": "metal-w4",
+    "label": "Chief Warrant Officer 4",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/warrant_officer/sm/cw4.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-w4.svg"
+  },
+  {
+    "key": "metal-w5",
+    "label": "Chief Warrant Officer 5",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/warrant_officer/sm/cw5.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-w5.svg"
+  },
+  {
+    "key": "metal-o1",
+    "label": "Second Lieutenant",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/second_lieutenant.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o1.svg"
+  },
+  {
+    "key": "metal-o2",
+    "label": "First Lieutenant",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/first_lieutenant.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o2.svg"
+  },
+  {
+    "key": "metal-o3",
+    "label": "Captain",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/captain.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o3.svg"
+  },
+  {
+    "key": "metal-o4",
+    "label": "Major",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/major.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o4.svg"
+  },
+  {
+    "key": "metal-o5",
+    "label": "Lieutenant Colonel",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/lieutenant_colonel.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o5.svg"
+  },
+  {
+    "key": "metal-o6",
+    "label": "Colonel",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/colonel.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o6.svg"
+  },
+  {
+    "key": "metal-o7",
+    "label": "Brigadier General",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/brigadier_general.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o7.svg"
+  },
+  {
+    "key": "metal-o8",
+    "label": "Major General",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/major_general.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o8.svg"
+  },
+  {
+    "key": "metal-o9",
+    "label": "Lieutenant General",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/lieutenant_general.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o9.svg"
+  },
+  {
+    "key": "metal-o10",
+    "label": "General",
+    "group": "metal",
+    "url": "https://www.army.mil/e2/images/rv7/ranks/badges/officer/sm/general.svg",
+    "source": "https://www.army.mil/ranks/",
+    "file": "metal-o10.svg"
+  },
+  {
+    "key": "cyber-officer",
+    "source": "https://www.usamm.com/products/army-officer-branch-of-service-collar-device-cyber-warfare",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/86192_4ebfca0b-1dae-40f2-b011-1265b7c2261a.jpg?v=1715120769",
+    "label": "Cyber",
+    "group": "officer",
+    "file": "cyber-officer.png"
+  },
+  {
+    "key": "service-cap-enlisted",
+    "source": "https://www.usamm.com/products/agsu-cap-devices-enlisted-and-officer",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85731-cap-device-enlisted.jpg?v=1652912406",
+    "label": "AGSU service cap, enlisted",
+    "group": "cap",
+    "file": "service-cap-enlisted.png"
+  },
+  {
+    "key": "service-cap-officer",
+    "source": "https://www.usamm.com/products/agsu-cap-devices-enlisted-and-officer",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/85730_cap-antique-officer.jpg?v=1653114153",
+    "label": "AGSU service cap, officer",
+    "group": "cap",
+    "file": "service-cap-officer.png"
+  },
+  {
+    "key": "acquisition-corps-enlisted",
+    "group": "enlisted",
+    "label": "Acquisition Corps",
+    "source": "https://www.usamm.com/products/acquisition-branch-insignia-enlisted",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/products/80165_us_army_acquisition_enlisted_branch_insignia_1_1.jpeg?v=1653098452",
+    "file": "acquisition-corps-enlisted.png"
+  },
+  {
+    "key": "cyber-enlisted",
+    "source": "https://www.usamm.com/products/army-officer-branch-of-service-collar-device-cyber-warfare",
+    "url": "https://cdn.shopify.com/s/files/1/0642/7853/files/86192_4ebfca0b-1dae-40f2-b011-1265b7c2261a.jpg?v=1715120769",
+    "label": "Cyber",
+    "group": "enlisted",
+    "file": "cyber-enlisted.png",
+    "derivation": "Officer device on a procedural one-inch gold disk, DA PAM 670-1 para 21-10c(16)."
+  },
+  {
+    "key": "christian-chaplain-officer",
+    "group": "officer",
+    "label": "Christian Chaplain",
+    "source": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "url": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "file": "christian-chaplain-officer.png",
+    "derivation": "Embedded insignia image and original transparency mask, page 21."
+  },
+  {
+    "key": "jewish-chaplain-officer",
+    "group": "officer",
+    "label": "Jewish Chaplain",
+    "source": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "url": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "file": "jewish-chaplain-officer.png",
+    "derivation": "Embedded insignia image and original transparency mask, page 21."
+  },
+  {
+    "key": "buddhist-chaplain-officer",
+    "group": "officer",
+    "label": "Buddhist Chaplain",
+    "source": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "url": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "file": "buddhist-chaplain-officer.png",
+    "derivation": "Embedded insignia image and original transparency mask, page 21."
+  },
+  {
+    "key": "muslim-chaplain-officer",
+    "group": "officer",
+    "label": "Muslim Chaplain",
+    "source": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "url": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "file": "muslim-chaplain-officer.png",
+    "derivation": "Embedded insignia image and original transparency mask, page 21."
+  },
+  {
+    "key": "hindu-chaplain-officer",
+    "group": "officer",
+    "label": "Hindu Chaplain",
+    "source": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "url": "https://api.army.mil/e2/c/downloads/2024/05/09/62b0afbb/army-chaplain-corps-brand-guidelines-february-2024.pdf#page=21",
+    "file": "hindu-chaplain-officer.png",
+    "derivation": "Embedded insignia image and original transparency mask, page 21."
+  },
+  {
+    "key": "sma-device",
+    "file": "sma-device.png",
+    "label": "Sergeant Major of the Army collar insignia",
+    "group": "appointment",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sma-bos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sma-bos.jpg",
+    "derivation": "Institute of Heraldry artwork credited by Commons, origin marked public domain. Trimmed drop shadow."
+  },
+  {
+    "key": "service-cap-sma",
+    "source": "https://home.army.mil/jackson/6816/1186/3535/PAM_670-1.pdf#page=167",
+    "url": "https://www.ar670.com/pdfs/DA-PAM-670-1.pdf#page=167",
+    "label": "DA Pam 670-1, 26 January 2021, figure 21-2, SMA service cap device",
+    "group": "cap",
+    "file": "service-cap-sma.png"
+  }
+]

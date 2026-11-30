@@ -1,0 +1,26 @@
+{
+  "tioh-root.html": {
+    "sourceUrl": "https://tioh.army.mil/Catalog/HeraldryList.aspx?CategoryId=22&grp=2&menu=Uniformed%20Services",
+    "asOf": "2026-11-29",
+    "sha256": "cdf7b3e20f75930f53ab991c449856b41c8934c2d6f431011100f6d876aa95a1",
+    "retrieval": "Jina Reader HTML response from public U.S. Army source"
+  },
+  "branch-bulk.html": {
+    "sourceUrl": "https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=9362&grp=2&menu=Uniformed%20Services",
+    "asOf": "2026-11-29",
+    "sha256": "09a0814f525a694bdbee8b6203a79ea3dbcbc723978c35aae833b46da32256fa",
+    "retrieval": "Jina Reader HTML response from public U.S. Army source"
+  },
+  "tioh-branches-inner.html": {
+    "sourceUrl": "https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=9362&grp=2&menu=Uniformed%20Services",
+    "asOf": "2026-11-29",
+    "sha256": "5197e7ed16a0f5954f0bdd8928d47bf4fd000880d707bd07b1115adeb7bac523",
+    "retrieval": "Jina Reader HTML response from public U.S. Army source"
+  },
+  "foia-category.html": {
+    "sourceUrl": "https://foia.army.mil/Home/publicRecords/87",
+    "asOf": "2026-11-29",
+    "sha256": "f2171970147cc7aa7dce8848a01519968d03243641cb511f31c28cc8074e334c",
+    "retrieval": "Jina Reader HTML response from public U.S. Army source"
+  }
+}

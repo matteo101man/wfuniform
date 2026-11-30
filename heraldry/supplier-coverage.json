@@ -1,0 +1,19 @@
+{
+  "army-unit-crests": {
+    "source": "https://www.usamm.com/collections/army-unit-crests",
+    "productCount": 2248,
+    "pages": 10,
+    "omitted": {
+      "unqualified type": 4
+    }
+  },
+  "patches-and-service-stripes": {
+    "source": "https://www.usamm.com/collections/patches-and-service-stripes",
+    "productCount": 1756,
+    "pages": 9,
+    "omitted": {
+      "unqualified colorway or non-SSI": 1110,
+      "different uniform item": 57
+    }
+  }
+}

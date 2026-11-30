@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\Matteo\Desktop\MilGS\Uniformity\WFUniform\heraldry\publish.py", line 98, in <module>
+    s=publish()
+  File "C:\Users\Matteo\Desktop\MilGS\Uniformity\WFUniform\heraldry\publish.py", line 92, in publish
+    save(OUT/"catalog.json",dict(asOf=date,records=rows))
+  File "C:\Users\Matteo\Desktop\MilGS\Uniformity\WFUniform\heraldry\publish.py", line 19, in save
+    temp.replace(path)
+  File "C:\Users\Matteo\AppData\Local\Programs\Python\Python310\lib\pathlib.py", line 1247, in replace
+    self._accessor.replace(self, target)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\Matteo\\Desktop\\MilGS\\Uniformity\\WFUniform\\public\\heraldry\\catalog.json.2qcfdvjw.tmp' -> 'C:\\Users\\Matteo\\Desktop\\MilGS\\Uniformity\\WFUniform\\public\\heraldry\\catalog.json'
+Traceback (most recent call last):
+  File "C:\Users\Matteo\Desktop\MilGS\Uniformity\WFUniform\heraldry\tioh_items.py", line 160, in <module>
+    if __name__=="__main__":main()
+  File "C:\Users\Matteo\Desktop\MilGS\Uniformity\WFUniform\heraldry\tioh_items.py", line 151, in main
+    subprocess.run([sys.executable,str(HERE/"publish.py")],check=True,stdout=subprocess.DEVNULL)
+  File "C:\Users\Matteo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\Matteo\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\python.exe', 'C:\\Users\\Matteo\\Desktop\\MilGS\\Uniformity\\WFUniform\\heraldry\\publish.py']' returned non-zero exit status 1.

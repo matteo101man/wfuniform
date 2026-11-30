@@ -1,0 +1,17 @@
+/node_modules/
+/.git/
+/dist/
+/comparison/
+/heraldry/
+/models/
+/public/
+/references/
+/release/
+/research/
+credentials.json
+*.mobileprovision
+*.p8
+*.p12
+*.ipa
+*.env
+.env*

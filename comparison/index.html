@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><base href="/">
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#19241f" />
+    <link rel="icon" href="./wf.png" />
+    <title>WFUniform</title>
+  </head>
+  <body>
+    <header><b class="mark">WF</b><span>Warfighter Uniform</span></header>
+    <main>
+      <section id="stage" aria-label="Interactive 3D uniform">
+        <div class="caption">Army Green Service Uniform</div>
+        <button
+          id="axis"
+          aria-label="Reset camera to front view"
+          title="Front view"
+        >
+          <i>X</i><i>Y</i><i>Z</i>
+        </button>
+        <div id="loading" role="status">Loading models</div>
+        <div id="prompt" role="status"></div>
+        <div id="label">⅛ in</div>
+        <nav aria-label="Camera controls">
+          <button id="orbit" aria-pressed="true">Orbit</button
+          ><button id="pan" aria-pressed="false">Pan</button
+          ><button id="near" aria-label="Zoom in">+</button
+          ><button id="far" aria-label="Zoom out">−</button
+          ><button id="rackView">Rack</button
+          ><button id="frame">Full view</button>
+        </nav>
+      </section>
+      <aside>
+        <small>CLASS A</small>
+        <h1>Uniform setup</h1>
+        <label for="surname">Nameplate</label
+        ><input id="surname" maxlength="20" value="GARZA" /><label for="cap"
+          >Headgear</label
+        ><select id="cap">
+          <option>Garrison cap</option>
+          <option>Service cap</option>
+          <option>Uncovered</option>
+        </select>
+        <fieldset>
+          <legend>Ribbon rack</legend>
+          <div id="awards"></div>
+        </fieldset>
+        <label class="check"
+          ><input type="checkbox" id="measure" checked /> Show pocket
+          clearance</label
+        >
+        <details>
+          <summary>Model layers</summary>
+          <div id="layers"></div>
+          <label class="pose" for="headTurn"
+            >Head turn <output id="turnValue">0°</output></label
+          ><input
+            id="headTurn"
+            type="range"
+            min="-25"
+            max="25"
+            step="1"
+            value="0"
+            disabled
+          /><button id="calibrate" disabled>Set pocket landmarks</button>
+        </details>
+      </aside>
+    </main>
+    <script type="module" src="/comparison/app.js"></script>
+  </body>
+</html>
+
+

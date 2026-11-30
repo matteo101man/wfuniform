@@ -1,0 +1,139 @@
+{
+  "branchesExamined": 42,
+  "designsWithExplicitImageLabel": 20,
+  "withoutLabelledRegimentalImage": [
+    {
+      "branch": "Air Defense Artillery",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15267&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Armor",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15270&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Tank and Armor Obsolete",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15274&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Aviation",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15280&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Army Bands",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15285&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Army Security, USAR Obsolete",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15284&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Cavalry Collar Insignia",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15286&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Chaplain Candidate",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15287&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Collar Insignia - Chaplain Assistant",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15289&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Coast Artillery (Obsolete)",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15292&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Electronic Warfare (Obsolete)",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15341&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Field Artillery",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15342&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "General Staff",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15344&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Immaterial and Command Sergeant Major",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15345&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Infantry",
+      "sectionPresent": true,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15346&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Inspector General",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15347&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Insular Affairs (Obsolete)",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15348&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Military Intelligence, USAR (Obsolete)",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15353&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "National Guard Bureau",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15355&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Staff Specialist, ARNG/USAR, Officers",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15362&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Warrant Officer's Collar Insignia (Obsolete)",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15364&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    },
+    {
+      "branch": "Insignia of Branch - Women's Army Corps (Obsolete)",
+      "sectionPresent": false,
+      "hasLabelledRegimentalImage": false,
+      "sourceUrl": "https://tioh.army.mil/Catalog/Heraldry.aspx?HeraldryId=15365&CategoryId=9362&grp=2&menu=Uniformed%20Services&ps=24&p=0"
+    }
+  ],
+  "sourceUrl": "https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=9362&grp=2&menu=Uniformed%20Services"
+}

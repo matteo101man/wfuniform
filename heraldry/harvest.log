@@ -1,0 +1,293 @@
+25 / 3454 last 3701 ok
+50 / 3454 last 4693 ok
+25 / 3467 last 9596 ok
+50 / 3467 last 7249 ok
+75 / 3467 last 8060 ok
+100 / 3467 last 4124 ok
+125 / 3467 last 3368 ok
+150 / 3467 last 4788 ok
+175 / 3467 last 4312 ok
+200 / 3467 last 8213 ok
+225 / 3467 last 8466 ok
+250 / 3467 last 9571 ok
+275 / 3467 last 8611 ok
+300 / 3467 last 3334 ok
+325 / 3467 last 3935 ok
+350 / 3467 last 7205 ok
+375 / 3467 last 7429 ok
+400 / 3467 last 4318 ok
+425 / 3467 last 4696 ok
+450 / 3467 last 3373 ok
+475 / 3467 last 8684 ok
+500 / 3467 last 9042 ok
+525 / 3467 last 7975 ok
+550 / 3467 last 3717 ok
+575 / 3467 last 8183 ok
+600 / 3467 last 4621 ok
+625 / 3467 last 7299 ok
+650 / 3467 last 10737 ok
+675 / 3467 last 7901 ok
+700 / 3467 last 5689 ok
+725 / 3467 last 8530 ok
+750 / 3467 last 7519 ok
+775 / 3467 last 8784 ok
+800 / 3467 last 7421 ok
+825 / 3467 last 3428 ok
+850 / 3467 last 9369 ok
+875 / 3467 last 8574 ok
+900 / 3467 last 3944 ok
+925 / 3467 last 7505 ok
+950 / 3467 last 8556 ok
+975 / 3467 last 8299 ok
+1000 / 3467 last 3945 ok
+1025 / 3467 last 3430 ok
+1050 / 3467 last 4325 ok
+1075 / 3467 last 3647 ok
+1100 / 3467 last 8280 ok
+1125 / 3467 last 3616 ok
+1150 / 3467 last 5730 ok
+1175 / 3467 last 8536 ok
+1200 / 3467 last 4328 ok
+1225 / 3467 last 10058 ok
+1250 / 3467 last 9639 ok
+1275 / 3467 last 9699 ok
+1300 / 3467 last 8234 ok
+1325 / 3467 last 4018 ok
+1350 / 3467 last 5728 ok
+1375 / 3467 last 8147 ok
+1400 / 3467 last 3548 ok
+1425 / 3467 last 7217 ok
+1450 / 3467 last 3876 ok
+1475 / 3467 last 6952 ok
+1500 / 3467 last 3205 ok
+1525 / 3467 last 3344 ok
+1550 / 3467 last 6086 ok
+1575 / 3467 last 9450 ok
+1600 / 3467 last 3549 ok
+1625 / 3467 last 4520 ok
+1650 / 3467 last 3442 ok
+1675 / 3467 last 4723 ok
+1700 / 3467 last 3112 ok
+1725 / 3467 last 7912 ok
+1750 / 3467 last 3217 ok
+1775 / 3467 last 8170 ok
+1800 / 3467 last 7156 ok
+1825 / 3467 last 9441 ok
+1850 / 3467 last 5875 ok
+1875 / 3467 last 7993 ok
+1900 / 3467 last 4625 ok
+1925 / 3467 last 3349 ok
+1950 / 3467 last 4732 ok
+1975 / 3467 last 3554 ok
+2000 / 3467 last 8331 ok
+2025 / 3467 last 4657 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4657&grp=2&menu=Uniformed%20Services
+2050 / 3467 last 3886 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3886&grp=2&menu=Uniformed%20Services
+2075 / 3467 last 3739 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3739&grp=2&menu=Uniformed%20Services
+2100 / 3467 last 9506 ok
+2125 / 3467 last 10788 ok
+2150 / 3467 last 7960 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=7960&grp=2&menu=Uniformed%20Services
+2175 / 3467 last 5925 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=5925&grp=2&menu=Uniformed%20Services
+2200 / 3467 last 7988 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=7988&grp=2&menu=Uniformed%20Services
+2225 / 3467 last 4651 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4651&grp=2&menu=Uniformed%20Services
+2250 / 3467 last 11004 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=11004&grp=2&menu=Uniformed%20Services
+2275 / 3467 last 3555 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3555&grp=2&menu=Uniformed%20Services
+2300 / 3467 last 8187 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=8187&grp=2&menu=Uniformed%20Services
+2325 / 3467 last 4567 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4567&grp=2&menu=Uniformed%20Services
+2350 / 3467 last 4582 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4582&grp=2&menu=Uniformed%20Services
+2375 / 3467 last 9696 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=9696&grp=2&menu=Uniformed%20Services
+2400 / 3467 last 3251 ok
+2425 / 3467 last 4459 ok
+2450 / 3467 last 4011 ok
+2475 / 3467 last 4587 ok
+2500 / 3467 last 4421 ok
+2525 / 3467 last 4107 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4107&grp=2&menu=Uniformed%20Services
+2550 / 3467 last 3455 ok
+2575 / 3467 last 9668 ok
+2600 / 3467 last 4109 ok
+2625 / 3467 last 6088 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=6088&grp=2&menu=Uniformed%20Services
+2650 / 3467 last 4291 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4291&grp=2&menu=Uniformed%20Services
+2675 / 3467 last 7216 ok
+2700 / 3467 last 8207 ok
+2725 / 3467 last 4239 ok
+2750 / 3467 last 4599 ok
+2775 / 3467 last 3162 ok
+2800 / 3467 last 3406 ok
+2825 / 3467 last 3928 ok
+2850 / 3467 last 10252 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=10252&grp=2&menu=Uniformed%20Services
+2875 / 3467 last 9133 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=9133&grp=2&menu=Uniformed%20Services
+2900 / 3467 last 2890 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=2890&grp=2&menu=Uniformed%20Services
+2925 / 3467 last 9096 ok
+2950 / 3467 last 8677 ok
+2975 / 3467 last 3288 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3288&grp=2&menu=Uniformed%20Services
+3000 / 3467 last 10462 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=10462&grp=2&menu=Uniformed%20Services
+3025 / 3467 last 10734 ok
+3050 / 3467 last 3816 ok
+3075 / 3467 last 10288 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=10288&grp=2&menu=Uniformed%20Services
+3100 / 3467 last 7458 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=7458&grp=2&menu=Uniformed%20Services
+3125 / 3467 last 4836 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4836&grp=2&menu=Uniformed%20Services
+3150 / 3467 last 8913 ok
+3175 / 3467 last 2936 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=2936&grp=2&menu=Uniformed%20Services
+3200 / 3467 last 8428 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=8428&grp=2&menu=Uniformed%20Services
+3225 / 3467 last 7747 ok
+3250 / 3467 last 4369 ok
+3275 / 3467 last 4391 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4391&grp=2&menu=Uniformed%20Services
+3300 / 3467 last 4420 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4420&grp=2&menu=Uniformed%20Services
+3325 / 3467 last 9098 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=9098&grp=2&menu=Uniformed%20Services
+3350 / 3467 last 10256 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=10256&grp=2&menu=Uniformed%20Services
+3375 / 3467 last 9238 ok
+3400 / 3467 last 2973 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=2973&grp=2&menu=Uniformed%20Services
+3425 / 3467 last 2986 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=2986&grp=2&menu=Uniformed%20Services
+3450 / 3467 last 5768 ok
+Finished 3467 attempts
+25 / 869 last 3238 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3238&grp=2&menu=Uniformed%20Services
+50 / 869 last 7464 ok
+75 / 869 last 3739 ok
+100 / 869 last 4278 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4278&grp=2&menu=Uniformed%20Services
+125 / 869 last 8730 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=8730&grp=2&menu=Uniformed%20Services
+150 / 869 last 7585 ok
+175 / 869 last 5672 ok
+200 / 869 last 3957 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3957&grp=2&menu=Uniformed%20Services
+225 / 869 last 3891 ok
+250 / 869 last 4564 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=4564&grp=2&menu=Uniformed%20Services
+275 / 869 last 4578 ok
+300 / 869 last 4288 ok
+325 / 869 last 8275 ok
+350 / 869 last 8298 ok
+375 / 869 last 3967 ok
+400 / 869 last 4755 ok
+425 / 869 last 3687 ok
+450 / 869 last 9842 ok
+475 / 869 last 10026 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=10026&grp=2&menu=Uniformed%20Services
+500 / 869 last 3464 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=3464&grp=2&menu=Uniformed%20Services
+525 / 869 last 10065 ok
+550 / 869 last 9126 ok
+575 / 869 last 4212 ok
+600 / 869 last 3289 No category or heraldic item title
+625 / 869 last 10715 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=10715&grp=2&menu=Uniformed%20Services
+650 / 869 last 8731 ok
+675 / 869 last 7458 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=7458&grp=2&menu=Uniformed%20Services
+700 / 869 last 7013 ok
+725 / 869 last 8863 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=8863&grp=2&menu=Uniformed%20Services
+750 / 869 last 4378 ok
+775 / 869 last 4438 ok
+800 / 869 last 11251 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=11251&grp=2&menu=Uniformed%20Services
+825 / 869 last 2881 ok
+850 / 869 last 2988 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/PageFlow.aspx?CategoryId=2988&grp=2&menu=Uniformed%20Services
+15 / 1119
+30 / 1119
+45 / 1119
+60 / 1119
+75 / 1119
+90 / 1119
+105 / 1119
+120 / 1119
+135 / 1119
+150 / 1119
+165 / 1119
+180 / 1119
+195 / 1119
+210 / 1119
+225 / 1119
+240 / 1119
+255 / 1119
+270 / 1119
+285 / 1119
+300 / 1119
+315 / 1119
+330 / 1119
+345 / 1119
+360 / 1119
+375 / 1119
+390 / 1119
+405 / 1119
+420 / 1119
+435 / 1119
+450 / 1119
+465 / 1119
+480 / 1119
+495 / 1119
+510 / 1119
+525 / 1119
+540 / 1119
+555 / 1119
+570 / 1119
+585 / 1119
+600 / 1119
+615 / 1119
+630 / 1119
+645 / 1119
+660 / 1119
+675 / 1119
+690 / 1119
+705 / 1119
+720 / 1119
+735 / 1119
+750 / 1119
+765 / 1119
+780 / 1119
+795 / 1119
+810 / 1119
+825 / 1119
+840 / 1119
+855 / 1119
+870 / 1119
+885 / 1119
+900 / 1119
+915 / 1119
+930 / 1119
+945 / 1119
+960 / 1119
+975 / 1119
+990 / 1119
+1005 / 1119
+1020 / 1119
+1035 / 1119
+1050 / 1119
+1065 / 1119
+1080 / 1119
+1095 / 1119
+1110 / 1119
+Finished 869 attempts
+25 / 398 last 5754 ok
+50 / 398 last 4618 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=4618&grp=2&menu=Uniformed%20Services
+75 / 398 last 3066 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=3066&grp=2&menu=Uniformed%20Services
+100 / 398 last 3110 ok
+25 / 273 last 3153 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=3153&grp=2&menu=Uniformed%20Services
+50 / 273 last 2855 ok
+75 / 273 last 3344 ok
+100 / 273 last 3918 ok
+125 / 273 last 3887 ok
+150 / 273 last 3685 ok
+175 / 273 last 7106 ok
+200 / 273 last 2920 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=2920&grp=2&menu=Uniformed%20Services
+225 / 273 last 5805 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=5805&grp=2&menu=Uniformed%20Services
+250 / 273 last 7058 ok
+Finished 273 attempts
+25 / 100 last 2848 ok
+50 / 100 last 10871 ok
+75 / 100 last 4200 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/https://tioh.army.mil/Catalog/HeraldryMulti.aspx?CategoryId=4200&grp=2&menu=Uniformed%20Services
+100 / 100 last 7499 ok
+15 / 355
+30 / 355
+45 / 355
+60 / 355
+75 / 355
+90 / 355
+105 / 355
+120 / 355
+135 / 355
+150 / 355
+165 / 355
+180 / 355
+195 / 355
+210 / 355
+225 / 355
+240 / 355
+255 / 355
+270 / 355
+285 / 355
+300 / 355
+315 / 355
+330 / 355
+345 / 355
+Finished 100 attempts

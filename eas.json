@@ -1,0 +1,16 @@
+{
+  "cli": {
+    "appVersionSource": "local"
+  },
+  "build": {
+    "production": {
+      "distribution": "store",
+      "ios": {
+        "scheme": "App",
+        "credentialsSource": "remote",
+        "config": "capacitor.yml",
+        "image": "macos-tahoe-26.6-xcode-27.0"
+      }
+    }
+  }
+}

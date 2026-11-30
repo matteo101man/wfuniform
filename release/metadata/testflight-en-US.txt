@@ -1,0 +1,10 @@
+Beta description
+Plan Army uniforms in 3D, configure a ribbon rack, and inspect placement guides.
+
+What to test
+Check first launch, orbit and pan, ribbon and nameplate inspection, and badge placement on both garment fits. Switch between service, combat and PT uniforms, relaunch, and verify that the profile and selections persist. Include your device model, garment, and reproduction steps with feedback. Use a fictional service profile.
+
+Feedback email
+contact@gmarketai.com
+
+Optional Coffee Tip: scroll to the footer and tap Buy me a coffee. All features are available without purchasing. Verify cancellation, pending approval, and a successful repeat purchase in the sandbox.

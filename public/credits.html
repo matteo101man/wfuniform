@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Credits | WFUniform</title>
+<style>:root{color-scheme:dark}body{margin:2rem auto;padding:0 1rem;max-width:46rem;background:#181b1a;color:#edeee8;font:1rem/1.55 system-ui,sans-serif}a{color:#d7c99f}li{margin:.4em 0}</style></head>
+<body><main><h1>Credits</h1><p>Catalog text adapted from articles by Wikipedia contributors is available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The entries below identify the articles and their contributors.</p>
+<ul id="articles"></ul></main>
+<script type="module">
+const list=document.getElementById("articles");
+const rows=await (await fetch("./award-index.json")).json();
+const articles=new Map();
+for(const row of rows){
+  if(row.secondary) articles.set(row.secondary.url,row.secondary.title);
+  if(row.stateNote) articles.set(row.stateSource,"List of decorations awarded by the United States National Guard");
+}
+for(const [url,title] of [...articles].sort((a,b)=>a[1].localeCompare(b[1]))){
+  const link=document.createElement("a"), entry=document.createElement("li");
+  link.href=url;link.textContent=title;entry.append(link);list.append(entry);
+}
+</script></body></html>

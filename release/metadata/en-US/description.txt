@@ -1,0 +1,9 @@
+Plan your Army uniform on a 3D mannequin. Choose AGSU Class A or Class B, the Army Combat Uniform in OCP, or summer and winter physical fitness clothing.
+
+Start with your garment, grade and branch. Add a nameplate, build a ribbon rack, and search awards by name or abbreviation. Equip your OCP blouse with combat and skill badges, qualification tabs, and breast-pocket identification badges.
+
+Orbit and pan around the uniform to see how the pieces sit on the fabric. Tap supported service-uniform items to see placement guides in inches, including ribbon clearance and nameplate alignment. Your configuration is saved on your device.
+
+WFUniform is an independent visual planning tool. Garment dimensions and fit vary. Verify final placement on your issued garment against current Army guidance and unit policy.
+
+All configuration features are free. An optional coffee tip supports the developer.

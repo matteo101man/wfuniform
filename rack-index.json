@@ -1,0 +1,376 @@
+[
+  {
+    "uid": 21,
+    "name": "Air Force Aerial Achievement",
+    "order": 23
+  },
+  {
+    "uid": 22,
+    "name": "Afghanistan Campaign Medal",
+    "order": 59
+  },
+  {
+    "uid": 24,
+    "name": "Airman's Medal",
+    "order": 16
+  },
+  {
+    "uid": 25,
+    "name": "Air Force Achievement Medal",
+    "order": 32
+  },
+  {
+    "uid": 26,
+    "name": "Air Force Combat Readiness",
+    "order": 75
+  },
+  {
+    "uid": 27,
+    "name": "Air Force Commendation",
+    "order": 27
+  },
+  {
+    "uid": 28,
+    "name": "Air Force Cross",
+    "order": 3
+  },
+  {
+    "uid": 29,
+    "name": "Air Force Distinguished Service",
+    "order": 8
+  },
+  {
+    "uid": 30,
+    "name": "Air Force Good Conduct",
+    "order": 37
+  },
+  {
+    "uid": 31,
+    "name": "Air Medal",
+    "order": 22
+  },
+  {
+    "uid": 33,
+    "name": "Antarctica Service Medal",
+    "order": 54
+  },
+  {
+    "uid": 34,
+    "name": "Armed Forces Expeditionary Medal",
+    "order": 55
+  },
+  {
+    "uid": 35,
+    "name": "Armed Forces Reserve Medal",
+    "order": 69
+  },
+  {
+    "uid": 36,
+    "name": "Armed Forces Service Medal",
+    "order": 65
+  },
+  {
+    "uid": 37,
+    "name": "Army Achievement Medal",
+    "order": 30,
+    "legacy": 1
+  },
+  {
+    "uid": 38,
+    "name": "Army Commendation Medal",
+    "order": 25,
+    "legacy": 0
+  },
+  {
+    "uid": 39,
+    "name": "Distinguished Service Cross",
+    "order": 1
+  },
+  {
+    "uid": 40,
+    "name": "Army Distinguished Service",
+    "order": 6
+  },
+  {
+    "uid": 41,
+    "name": "Army Good Conduct Medal",
+    "order": 35,
+    "legacy": 2
+  },
+  {
+    "uid": 42,
+    "name": "Noncommissioned Officer Professional Development Ribbon",
+    "order": 70
+  },
+  {
+    "uid": 43,
+    "name": "Army of Occupation Medal",
+    "order": 50
+  },
+  {
+    "uid": 44,
+    "name": "Overseas Service Ribbon",
+    "order": 72,
+    "legacy": 5
+  },
+  {
+    "uid": 45,
+    "name": "Army Reserve Components Achievement Medal",
+    "order": 39
+  },
+  {
+    "uid": 46,
+    "name": "Army Reserve Components Overseas Training Ribbon",
+    "order": 73
+  },
+  {
+    "uid": 47,
+    "name": "Army Sea Duty",
+    "order": 68
+  },
+  {
+    "uid": 48,
+    "name": "Army Service Ribbon",
+    "order": 71,
+    "legacy": 4
+  },
+  {
+    "uid": 88,
+    "name": "Bronze Star Medal",
+    "order": 18,
+    "legacy": 6
+  },
+  {
+    "uid": 89,
+    "name": "Coast Guard Achievement",
+    "order": 33
+  },
+  {
+    "uid": 91,
+    "name": "Coast Guard Commendation",
+    "order": 28
+  },
+  {
+    "uid": 93,
+    "name": "Coast Guard Distinguished Service",
+    "order": 9
+  },
+  {
+    "uid": 95,
+    "name": "Coast Guard Good Conduct",
+    "order": 38
+  },
+  {
+    "uid": 96,
+    "name": "Coast Guard Medal",
+    "order": 17
+  },
+  {
+    "uid": 99,
+    "name": "Coast Guard Reserve Good Conduct",
+    "order": 43
+  },
+  {
+    "uid": 101,
+    "name": "Coast Guard Special Operations Service",
+    "order": 74
+  },
+  {
+    "uid": 102,
+    "name": "Defense Distinguished Service",
+    "order": 5
+  },
+  {
+    "uid": 103,
+    "name": "Defense Meritorious Service",
+    "order": 20
+  },
+  {
+    "uid": 104,
+    "name": "Defense Superior Service",
+    "order": 11
+  },
+  {
+    "uid": 105,
+    "name": "Distinguished Flying Cross",
+    "order": 13
+  },
+  {
+    "uid": 107,
+    "name": "Global War on Terrorism Expeditionary Medal",
+    "order": 62
+  },
+  {
+    "uid": 108,
+    "name": "Global War on Terrorism Service Medal",
+    "order": 63
+  },
+  {
+    "uid": 109,
+    "name": "Humanitarian Service Medal",
+    "order": 66
+  },
+  {
+    "uid": 110,
+    "name": "Inherent Resolve Campaign",
+    "order": 61
+  },
+  {
+    "uid": 112,
+    "name": "Iraq Campaign Medal",
+    "order": 60
+  },
+  {
+    "uid": 113,
+    "name": "Joint Achievement",
+    "order": 29
+  },
+  {
+    "uid": 114,
+    "name": "Joint Commendation",
+    "order": 24
+  },
+  {
+    "uid": 115,
+    "name": "Korea Defense Service Medal",
+    "order": 64
+  },
+  {
+    "uid": 117,
+    "name": "Kosovo Campaign Medal",
+    "order": 58
+  },
+  {
+    "uid": 120,
+    "name": "Legion of Merit",
+    "order": 12
+  },
+  {
+    "uid": 122,
+    "name": "Medal of Honor",
+    "order": 0
+  },
+  {
+    "uid": 126,
+    "name": "Meritorious Service Medal",
+    "order": 21,
+    "legacy": 8
+  },
+  {
+    "uid": 128,
+    "name": "National Defense Service Medal",
+    "order": 52,
+    "legacy": 3
+  },
+  {
+    "uid": 134,
+    "name": "Naval Reserve Meritorious Service",
+    "order": 40
+  },
+  {
+    "uid": 135,
+    "name": "Navy and Marine Corps",
+    "order": 15
+  },
+  {
+    "uid": 136,
+    "name": "Navy Cross",
+    "order": 2
+  },
+  {
+    "uid": 137,
+    "name": "Navy Distinguished Service",
+    "order": 7
+  },
+  {
+    "uid": 139,
+    "name": "Navy Good Conduct",
+    "order": 36
+  },
+  {
+    "uid": 140,
+    "name": "Navy Marine Corps Achievement",
+    "order": 31
+  },
+  {
+    "uid": 142,
+    "name": "Navy Marine Corps Commendation",
+    "order": 26
+  },
+  {
+    "uid": 147,
+    "name": "Navy Sea Service Deployment",
+    "order": 76
+  },
+  {
+    "uid": 148,
+    "name": "Military Outstanding Volunteer Service Medal",
+    "order": 67
+  },
+  {
+    "uid": 153,
+    "name": "Prisoner of War Medal",
+    "order": 34
+  },
+  {
+    "uid": 154,
+    "name": "Purple Heart",
+    "order": 19,
+    "legacy": 7
+  },
+  {
+    "uid": 159,
+    "name": "Selected Marine Corps Reserve",
+    "order": 41
+  },
+  {
+    "uid": 160,
+    "name": "Silver Star",
+    "order": 10
+  },
+  {
+    "uid": 161,
+    "name": "Soldier's Medal",
+    "order": 14
+  },
+  {
+    "uid": 169,
+    "name": "Vietnam Service Medal",
+    "order": 56
+  },
+  {
+    "uid": 2044,
+    "name": "Korean Service Medal",
+    "order": 53
+  },
+  {
+    "uid": 2045,
+    "name": "Medal of Humane Action",
+    "order": 51
+  },
+  {
+    "uid": 2047,
+    "name": "World War II Victory Medal",
+    "order": 49
+  },
+  {
+    "uid": 2049,
+    "name": "Asiatic-Pacific Campaign Medal",
+    "order": 47
+  },
+  {
+    "uid": 2050,
+    "name": "American Campaign Medal",
+    "order": 46
+  },
+  {
+    "uid": 2051,
+    "name": "Women's Army Corps Service Medal",
+    "order": 45
+  },
+  {
+    "uid": 2052,
+    "name": "American Defense Service Medal",
+    "order": 44
+  }
+]

@@ -1,0 +1,13 @@
+build:
+  name: Archive Capacitor app
+  steps:
+    - eas/checkout
+    - run:
+        name: Verify packaged viewer
+        command: test -s ios/App/public/index.html && test -s ios/App/public/studio/issue-mshirt.glb
+    - eas/configure_ios_credentials
+    - eas/generate_gymfile_from_template:
+        inputs:
+          credentials: ${ eas.job.secrets.buildCredentials }
+    - eas/run_fastlane
+    - eas/find_and_upload_build_artifacts
